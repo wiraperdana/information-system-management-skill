@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#153f4d">
+  <title>Ruang Latihan Ujian</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="masthead">
+      <div class="brand-mark" aria-hidden="true">M</div>
+      <div class="brand-copy"><span class="eyebrow">SIMULASI UJIAN LOKAL</span><h1>Ruang Latihan</h1></div>
+      <div class="header-actions">
+        <label class="file-action" for="set-file">Ganti set soal</label>
+        <input id="set-file" type="file" accept="application/json,.json" hidden>
+        <span id="timer" class="timer" aria-live="off">120:00</span>
+      </div>
+    </header>
+
+    <div id="load-error" class="load-error" hidden></div>
+    <div id="exam" class="exam-layout" hidden>
+      <aside class="sidebar">
+        <div class="course-label" id="course-label"></div>
+        <h2 id="set-title"></h2>
+        <p id="set-description" class="muted"></p>
+        <div class="progress-block"><div class="progress-label"><span>Terjawab</span><strong id="progress-text">0 / 85</strong></div><div class="progress-track"><div id="progress-fill"></div></div></div>
+        <nav id="question-nav" aria-label="Navigasi soal"></nav>
+        <div class="sidebar-bottom">
+          <button id="submit-button" class="primary-button" type="button">Submit jawaban</button>
+          <button id="reset-button" class="text-button" type="button">Mulai ulang simulasi</button>
+        </div>
+      </aside>
+
+      <main class="main-content">
+        <div id="result-panel" class="result-panel" hidden></div>
+        <div class="question-topline"><span id="question-kind" class="kind-pill"></span><span id="question-number" class="question-number"></span></div>
+        <div class="question-card">
+          <div class="question-meta"><span id="topic-name"></span><span id="source-locator"></span></div>
+          <h2 id="question-prompt"></h2>
+          <div id="answer-area"></div>
+          <div id="answer-feedback" class="answer-feedback" hidden></div>
+        </div>
+        <div class="question-controls">
+          <button id="previous-button" class="outline-button" type="button">← Sebelumnya</button>
+          <span id="keyboard-hint">Tombol A–E untuk memilih opsi</span>
+          <button id="next-button" class="outline-button" type="button">Berikutnya →</button>
+        </div>
+      </main>
+    </div>
+  </div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

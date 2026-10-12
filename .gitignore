@@ -1,0 +1,9 @@
+.DS_Store
+__pycache__/
+*.pyc
+_output/uts-simulator/jawaban-*.json
+_output/uts-simulator/nilai-esai-*.json
+
+# Materi pihak ketiga, tidak diterbitkan: slide dosen (adaptasi Laudon) dan
+# catatan kelas. Korpus dibangun ulang lokal dengan scripts/sync_sources.py.
+sources/topik-*/

@@ -1,0 +1,4 @@
+interface:
+  display_name: "MSI"
+  short_description: "Analisis MSI berbasis slide dan catatan kuliah Wira"
+  default_prompt: "Gunakan materi MSI yang tersimpan di repo untuk menjawab pertanyaan ini dengan rujukan slide atau catatan yang tepat."

@@ -1,0 +1,195 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "id": "t1-9d6b1a15564e",
+      "topic": 1,
+      "kind": "slide",
+      "path": "sources/topik-1/Ch 1 - IS in Global Business.pdf",
+      "original_name": "Ch 1 - IS in Global Business.pdf",
+      "sha256": "9d6b1a15564e948c292c675dbf2dd2f76adc99242385bc725ffdfb10975fc452",
+      "bytes": 1545392,
+      "added_on": "2026-10-11"
+    },
+    {
+      "id": "t2-7780094bc380",
+      "topic": 2,
+      "kind": "augmented-slide",
+      "path": "sources/topik-2/AF-Ch 2 - Global E-business and Collaboration-A1.2.pdf",
+      "original_name": "AF-Ch 2 - Global E-business and Collaboration-A1.2.pdf",
+      "sha256": "7780094bc3800be8b73d4215732cb744749111806ed6efc1ea178cabb42220fc",
+      "bytes": 2360234,
+      "added_on": "2026-10-11"
+    },
+    {
+      "id": "t2-67c2e9ba2cb7",
+      "topic": 2,
+      "kind": "slide",
+      "path": "sources/topik-2/Ch 2 - Global E-business and Collaboration_updated.pdf",
+      "original_name": "Ch 2 - Global E-business and Collaboration_updated.pdf",
+      "sha256": "67c2e9ba2cb70ef4d0e50f4523a545a920fe90ab341d4fc97bef4abddebbafc0",
+      "bytes": 1677281,
+      "added_on": "2026-10-11"
+    },
+    {
+      "id": "t3-4756f26e5d69",
+      "topic": 3,
+      "kind": "augmented-slide",
+      "path": "sources/topik-3/AF-Ch 3-Information Systems, Organizations and Strategy-A1.1.pdf",
+      "original_name": "AF-Ch 3-Information Systems, Organizations and Strategy-A1.1.pdf",
+      "sha256": "4756f26e5d6966604b3d93e775fb9fd593a9fb979e2fd5fd82aa437d5a05344b",
+      "bytes": 3667997,
+      "added_on": "2026-10-11"
+    },
+    {
+      "id": "t3-5c43f94b653a",
+      "topic": 3,
+      "kind": "lecture-note",
+      "path": "sources/topik-3/[MIK] MSI - 3 - 7 September 2026 - Organisasi, Strategi, dan Dampak Sistem Informasi dalam Konteks Bisnis - Komprehensif.md",
+      "original_name": "[MIK] MSI - 3 - 7 September 2026 - Organisasi, Strategi, dan Dampak Sistem Informasi dalam Konteks Bisnis - Komprehensif.md",
+      "sha256": "5c43f94b653a058ef4984b1131bbe0dacd30e9c1ec68122bdfbba412e3e47324",
+      "bytes": 25385,
+      "added_on": "2026-10-11"
+    },
+    {
+      "id": "t3-90fc7e1e1c64",
+      "topic": 3,
+      "kind": "lecture-note",
+      "path": "sources/topik-3/[MIK] MSI - 3 - 7 September 2026 - Organisasi, Strategi, dan Dampak Sistem Informasi dalam Konteks Bisnis.md",
+      "original_name": "[MIK] MSI - 3 - 7 September 2026 - Organisasi, Strategi, dan Dampak Sistem Informasi dalam Konteks Bisnis.md",
+      "sha256": "90fc7e1e1c645de10f8e3b46f14273423e6f2c0bffef314bc434ec1de6c464e9",
+      "bytes": 14386,
+      "added_on": "2026-10-11"
+    },
+    {
+      "id": "t3-f342cac9a557",
+      "topic": 3,
+      "kind": "slide",
+      "path": "sources/topik-3/Ch 3 - Information Systems, Organizations, and Strategy.pdf",
+      "original_name": "Ch 3 - Information Systems, Organizations, and Strategy.pdf",
+      "sha256": "f342cac9a557b2ad819562addd5203b54ba3ea24d5963ba01207448d74e28241",
+      "bytes": 1818783,
+      "added_on": "2026-10-11"
+    },
+    {
+      "id": "t4-7b157e0a711e",
+      "topic": 4,
+      "kind": "augmented-slide",
+      "path": "sources/topik-4/Ch5-AF-IT Infrastructure and Emerging Technologies-A1.0.pdf",
+      "original_name": "Ch5-AF-IT Infrastructure and Emerging Technologies-A1.0.pdf",
+      "sha256": "7b157e0a711e15eb3d6859279d627e98de643b44874a190b5878f487ddb4d07d",
+      "bytes": 2598980,
+      "added_on": "2026-10-11"
+    },
+    {
+      "id": "t4-6aad63c7440a",
+      "topic": 4,
+      "kind": "lecture-note",
+      "path": "sources/topik-4/[MIK] MSI - 4 - IT Architecture & IT Infrastructure - Komprehensif.md",
+      "original_name": "[MIK] MSI - 4 - IT Architecture & IT Infrastructure - Komprehensif.md",
+      "sha256": "6aad63c7440a3a165c29fb4b456059bd04b5678a5ff9b51deaa253621194dc9d",
+      "bytes": 24599,
+      "added_on": "2026-10-11"
+    },
+    {
+      "id": "t4-6bbe0895a40d",
+      "topic": 4,
+      "kind": "slide",
+      "path": "sources/topik-4/Ch 5 - IT Infrastructure and Emerging Technologies - 24022025.pdf",
+      "original_name": "Ch 5 - IT Infrastructure and Emerging Technologies - 24022025.pdf",
+      "sha256": "6bbe0895a40d368e88ca11e0877a722c8a2368ad3016be42484df88d0dbcf38c",
+      "bytes": 1901765,
+      "added_on": "2026-10-11"
+    },
+    {
+      "id": "t5-60b943493aea",
+      "topic": 5,
+      "kind": "augmented-slide",
+      "path": "sources/topik-5/Ch 6-AF-FoundationsOfBsinssIntllgnceDatabasesAndInformation.pdf",
+      "original_name": "Ch 6-AF-FoundationsOfBsinssIntllgnceDatabasesAndInformation.pdf",
+      "sha256": "60b943493aeaa8897c8c7ae704ff2c18106e9c35dfd5263e2d4a55ec9f1e7988",
+      "bytes": 2051856,
+      "added_on": "2026-10-11"
+    },
+    {
+      "id": "t5-3e06ab7985a7",
+      "topic": 5,
+      "kind": "lecture-note",
+      "path": "sources/topik-5/[MIK] MSI - Database - Komprehensif.md",
+      "original_name": "[MIK] MSI - Database - Komprehensif.md",
+      "sha256": "3e06ab7985a7ee36697d8bcde86a21c1da96fa20e01df6066457b78022cd97e9",
+      "bytes": 21721,
+      "added_on": "2026-10-11"
+    },
+    {
+      "id": "t5-4f449a0d7cb9",
+      "topic": 5,
+      "kind": "lecture-note",
+      "path": "sources/topik-5/[MIK] MSI - Database.md",
+      "original_name": "[MIK] MSI - Database.md",
+      "sha256": "4f449a0d7cb9e6de2b213357eb2974699a3274d02589fa1e4c02778aec5b22ee",
+      "bytes": 16405,
+      "added_on": "2026-10-11"
+    },
+    {
+      "id": "t5-3e60b405032b",
+      "topic": 5,
+      "kind": "slide",
+      "path": "sources/topik-5/Ch 6 - Foundations of Business Intelligence Databases and Information.pdf",
+      "original_name": "Ch 6 - Foundations of Business Intelligence Databases and Information.pdf",
+      "sha256": "3e60b405032bfa27f2e45f7e5e49ae567469c89e2d2295cf580c501c7c8effcd",
+      "bytes": 1470903,
+      "added_on": "2026-10-11"
+    },
+    {
+      "id": "t6-96e0fa7aa2fa",
+      "topic": 6,
+      "kind": "augmented-slide",
+      "path": "sources/topik-6/Ch 7-AF-Tele,internet,andWireless technology-A1.pdf",
+      "original_name": "Ch 7-AF-Tele,internet,andWireless technology-A1.pdf",
+      "sha256": "96e0fa7aa2fa5f4e68c309432b090216f497e0e7826bee4c98909e6e751c0895",
+      "bytes": 4005332,
+      "added_on": "2026-10-11"
+    },
+    {
+      "id": "t6-1b1eebf6f2b8",
+      "topic": 6,
+      "kind": "lecture-note",
+      "path": "sources/topik-6/[MIK] MSI - Telekomunikasi - Komprehensif 2.md",
+      "original_name": "[MIK] MSI - Telekomunikasi - Komprehensif 2.md",
+      "sha256": "1b1eebf6f2b82e9330275a8e5f146e80ab0ebca00c24bfaf588cc5e18ad87534",
+      "bytes": 23106,
+      "added_on": "2026-10-11"
+    },
+    {
+      "id": "t6-54e134314985",
+      "topic": 6,
+      "kind": "lecture-note",
+      "path": "sources/topik-6/[MIK] MSI - Telekomunikasi - Komprehensif.md",
+      "original_name": "[MIK] MSI - Telekomunikasi - Komprehensif.md",
+      "sha256": "54e1343149856108716fcd20b089e8bb743d78a11aad6745001fd2292ca45754",
+      "bytes": 16028,
+      "added_on": "2026-10-11"
+    },
+    {
+      "id": "t6-155eeab4c88c",
+      "topic": 6,
+      "kind": "lecture-note",
+      "path": "sources/topik-6/[MIK] MSI - Telekomunikasi.md",
+      "original_name": "[MIK] MSI - Telekomunikasi.md",
+      "sha256": "155eeab4c88ce64ced4cc07088dcffe99f9b67a9554ae3d5470d780abc16f5d6",
+      "bytes": 18163,
+      "added_on": "2026-10-11"
+    },
+    {
+      "id": "t6-eb6b2434030e",
+      "topic": 6,
+      "kind": "slide",
+      "path": "sources/topik-6/Ch 7 - Telecommunication, internet, and wireless technology_v1_09032025.pdf",
+      "original_name": "Ch 7 - Telecommunication, internet, and wireless technology_v1_09032025.pdf",
+      "sha256": "eb6b2434030e2dd8219fb3a6c959ce37c6d3389dcf9556bdef785fa7613680ab",
+      "bytes": 2781657,
+      "added_on": "2026-10-11"
+    }
+  ]
+}

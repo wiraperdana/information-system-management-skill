@@ -1,0 +1,9 @@
+# Format set dan penilaian simulator
+
+Satu berkas JSON dalam `_output/uts-simulator/sets/` menyatakan satu simulasi. `id` unik, `title`, `course`, `duration_minutes`, `points_per_mcq`, `points_per_essay`, `questions`, dan `essays` wajib. `topic_labels` adalah peta nomor topik ke judul pendek untuk tampilan. Soal pilihan ganda punya `id`, `topic`, `prompt`, tepat lima `options`, `answer` sebagai indeks 0-4, `explanation`, dan `source` berisi lokasi sumber. Set MSI memakai `source.id`, `source.topic`, dan `source.slides` sebagai rujukan yang dapat diperiksa di `sources/manifest.json`. Esai punya `id`, `topic`, `prompt`, `source`, dan `rubric` item sebanyak `points_per_essay`. Tiap item berisi `criterion` serta `expected`, bernilai maksimal 1 poin.
+
+Set MSI pertama memakai 80 pilihan ganda dan 5 esai. Bobotnya tetap 1 dan 4. Set mata kuliah lain boleh memakai jumlah/bobot berbeda melalui field `points_per_mcq` dan `points_per_essay`, dengan nilai maksimum dihitung dari set. Konten soal harus berasal dari sumber yang tersedia di repo set itu. Beri lokasi sumber per soal agar kunci dapat diaudit. Saat isi atau kunci sebuah set berubah, simpan sebagai berkas dengan `id` baru supaya percobaan lama tetap cocok dengan versinya.
+
+Ekspor attempt hanya berisi `set_id`, waktu, pilihan pengguna, jawaban esai, dan skor pilihan ganda. Kunci dan rubrik tidak masuk attempt. Laporan penilaian esai berisi `set_id`, `attempt_id`, `essay_scores` berisi lima objek `{id, criterion_scores, feedback}`, dan `total_essay_score`. Tiap `criterion_scores` berisi empat angka 0, 0.5, atau 1. UI memeriksa jumlah serta menghitung `mcq_score + total_essay_score` saat laporan diimpor.
+
+Rubrik memberi poin pada isi yang benar dan penalaran yang relevan. Parafrasa akurat diterima. Bila jawaban berisi klaim salah yang mengubah kesimpulan, jelaskan dampaknya pada kriteria terkait. Jika sumber sendiri ambigu, jangan memaksakan satu jawaban; tandai kebutuhan klarifikasi.

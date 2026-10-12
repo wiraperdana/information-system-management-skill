@@ -1,0 +1,1686 @@
+{
+  "schema_version": 1,
+  "id": "msi-uts-topik-1-6-2026",
+  "title": "Simulasi UTS Manajemen Sistem Informasi",
+  "course": "MSI CSIM603182",
+  "description": "Topik 1 sampai 6. Semua pertanyaan merujuk slide kuliah dan catatan kelas yang tersimpan dalam repo.",
+  "duration_minutes": 120,
+  "points_per_mcq": 1,
+  "points_per_essay": 4,
+  "questions": [
+    {
+      "id": "M001",
+      "topic": 1,
+      "prompt": "Sebuah toko mencatat 500 transaksi, lalu menghasilkan laporan penjualan per kategori. Apa yang paling tepat disebut informasi?",
+      "options": [
+        "Laporan penjualan per kategori yang telah diolah",
+        "Setiap angka transaksi mentah",
+        "Perangkat kasir yang merekam transaksi",
+        "Kabel jaringan antar kasir",
+        "Aturan kerja petugas kasir"
+      ],
+      "answer": 0,
+      "explanation": "Informasi adalah data yang telah diolah dan diberi konteks untuk keputusan.",
+      "source": {
+        "id": "t1-9d6b1a15564e",
+        "topic": 1,
+        "slides": "16-19"
+      }
+    },
+    {
+      "id": "M002",
+      "topic": 1,
+      "prompt": "Manakah urutan fungsi dasar sistem informasi yang paling sesuai slide?",
+      "options": [
+        "Output → input → feedback → pemrosesan",
+        "Input → pemrosesan → output → feedback",
+        "Pemrosesan → output → input → feedback",
+        "Feedback → output → pemrosesan → input",
+        "Input → feedback → output → pemrosesan"
+      ],
+      "answer": 1,
+      "explanation": "Slide fungsi IS menempatkan input, pemrosesan, output, lalu umpan balik untuk koreksi.",
+      "source": {
+        "id": "t1-9d6b1a15564e",
+        "topic": 1,
+        "slides": "16-19"
+      }
+    },
+    {
+      "id": "M003",
+      "topic": 1,
+      "prompt": "Tiga dimensi yang harus dibaca bersama saat menilai sebuah sistem informasi adalah ...",
+      "options": [
+        "Hardware, software, dan jaringan",
+        "Pelanggan, pemasok, dan pesaing",
+        "Organisasi, manajemen, dan teknologi",
+        "Input, output, dan penyimpanan",
+        "Biaya, pendapatan, dan laba"
+      ],
+      "answer": 2,
+      "explanation": "IS adalah sistem sosioteknis dengan dimensi organisasi, manajemen, dan teknologi.",
+      "source": {
+        "id": "t1-9d6b1a15564e",
+        "topic": 1,
+        "slides": "20-24"
+      }
+    },
+    {
+      "id": "M004",
+      "topic": 1,
+      "prompt": "Manajer menggunakan data penjualan saat ini untuk menambah stok sebelum terjadi kekosongan. Tujuan strategis IS yang paling langsung terlihat adalah ...",
+      "options": [
+        "Trade secret",
+        "Disintermediation",
+        "Outsourcing",
+        "Improved decision making",
+        "Patent protection"
+      ],
+      "answer": 3,
+      "explanation": "Data tepat waktu membantu manajer mengambil keputusan yang lebih baik.",
+      "source": {
+        "id": "t1-9d6b1a15564e",
+        "topic": 1,
+        "slides": "15"
+      }
+    },
+    {
+      "id": "M005",
+      "topic": 1,
+      "prompt": "Sebuah bank mengoperasikan layanan digital karena nasabah dan industri telah menjadikannya syarat dasar. Ini terutama menggambarkan tujuan ...",
+      "options": [
+        "Infomediation",
+        "Rationalization",
+        "Data mining",
+        "Green computing",
+        "Survival"
+      ],
+      "answer": 4,
+      "explanation": "Survival menjelaskan investasi IS yang diperlukan agar perusahaan tetap dapat beroperasi dalam industrinya.",
+      "source": {
+        "id": "t1-9d6b1a15564e",
+        "topic": 1,
+        "slides": "15"
+      }
+    },
+    {
+      "id": "M006",
+      "topic": 1,
+      "prompt": "Ciri utama digital firm dalam materi adalah ...",
+      "options": [
+        "Relasi penting dan aset inti dikelola melalui sarana digital",
+        "Semua karyawan harus bekerja dari rumah",
+        "Tidak ada lagi pemasok eksternal",
+        "Seluruh produk wajib berwujud digital",
+        "Keputusan bisnis tidak memerlukan manajer"
+      ],
+      "answer": 0,
+      "explanation": "Digital firm memediasi relasi utama dan mengelola aset penting secara digital.",
+      "source": {
+        "id": "t1-9d6b1a15564e",
+        "topic": 1,
+        "slides": "14"
+      }
+    },
+    {
+      "id": "M007",
+      "topic": 1,
+      "prompt": "Perusahaan membeli ERP baru, tetapi tiap divisi tetap memakai kode produk berbeda. Kebutuhan yang paling kurang adalah ...",
+      "options": [
+        "Penambahan monitor bagi semua pegawai",
+        "Aset pelengkap organisasi berupa standar proses dan data bersama",
+        "Lebih banyak iklan di media sosial",
+        "Pendaftaran trademark baru",
+        "Pengurangan seluruh jaringan kantor"
+      ],
+      "answer": 1,
+      "explanation": "Nilai investasi TI memerlukan penyesuaian proses, standar, dan cara kerja organisasi.",
+      "source": {
+        "id": "t1-9d6b1a15564e",
+        "topic": 1,
+        "slides": "25-27"
+      }
+    },
+    {
+      "id": "M008",
+      "topic": 1,
+      "prompt": "Maskapai menjual tiket di situsnya langsung kepada penumpang sehingga agen tradisional tidak dilibatkan. Konsepnya adalah ...",
+      "options": [
+        "Reintermediation",
+        "Hypermediation",
+        "Disintermediation",
+        "Infomediation",
+        "Outsourcing"
+      ],
+      "answer": 2,
+      "explanation": "Disintermediation menghilangkan perantara dari transaksi.",
+      "source": {
+        "id": "t1-9d6b1a15564e",
+        "topic": 1,
+        "slides": "28"
+      }
+    },
+    {
+      "id": "M009",
+      "topic": 1,
+      "prompt": "Platform baru mempertemukan petani, distributor, dan pembeli dalam susunan rantai pasok yang baru. Konsepnya adalah ...",
+      "options": [
+        "Disintermediation",
+        "Program-data dependence",
+        "Operational excellence",
+        "Reintermediation",
+        "Data governance"
+      ],
+      "answer": 3,
+      "explanation": "Reintermediation membentuk kembali peran perantara dan hubungan pihak-pihak dalam transaksi.",
+      "source": {
+        "id": "t1-9d6b1a15564e",
+        "topic": 1,
+        "slides": "28"
+      }
+    },
+    {
+      "id": "M010",
+      "topic": 1,
+      "prompt": "Apa inti pendekatan sociotechnical terhadap IS?",
+      "options": [
+        "Memilih teknologi tercanggih sebelum memeriksa organisasi",
+        "Menghilangkan semua aturan organisasi",
+        "Menyerahkan seluruh keputusan kepada algoritme",
+        "Membatasi analisis pada biaya hardware",
+        "Mengoptimalkan sistem sosial dan teknis secara bersama"
+      ],
+      "answer": 4,
+      "explanation": "Kinerja organisasi membaik jika teknologi dan cara kerja manusia diselaraskan.",
+      "source": {
+        "id": "t1-9d6b1a15564e",
+        "topic": 1,
+        "slides": "29-30"
+      }
+    },
+    {
+      "id": "M011",
+      "topic": 1,
+      "prompt": "Dalam sistem kasir ritel, tugas manajer menetapkan target dan tindakan koreksi termasuk dimensi ...",
+      "options": [
+        "Manajemen",
+        "Jaringan",
+        "Hardware",
+        "Data mentah",
+        "Telekomunikasi"
+      ],
+      "answer": 0,
+      "explanation": "Dimensi manajemen mencakup keputusan, strategi, alokasi sumber daya, dan tindakan pemecahan masalah.",
+      "source": {
+        "id": "t1-9d6b1a15564e",
+        "topic": 1,
+        "slides": "21-24"
+      }
+    },
+    {
+      "id": "M012",
+      "topic": 1,
+      "prompt": "Simbol yang membedakan sebuah produk di pasar paling tepat dilindungi sebagai ...",
+      "options": [
+        "Patent",
+        "Trademark",
+        "Trade secret",
+        "Database record",
+        "Transaction log"
+      ],
+      "answer": 1,
+      "explanation": "Trademark melindungi tanda, simbol, dan identitas produk di pasar.",
+      "source": {
+        "id": "t1-9d6b1a15564e",
+        "topic": 1,
+        "slides": "31-32"
+      }
+    },
+    {
+      "id": "M013",
+      "topic": 1,
+      "prompt": "Peralihan dari supply-push ke demand-pull berarti perusahaan terutama ...",
+      "options": [
+        "Memproduksi barang tanpa membaca permintaan",
+        "Menghentikan seluruh layanan mandiri",
+        "Menggunakan informasi kebutuhan pelanggan untuk membentuk penawaran",
+        "Menghapus hubungan dengan pemasok",
+        "Mengganti semua pekerja dengan mesin"
+      ],
+      "answer": 2,
+      "explanation": "Demand-pull menempatkan informasi keinginan pelanggan sebagai pendorong produk dan layanan.",
+      "source": {
+        "id": "t1-9d6b1a15564e",
+        "topic": 1,
+        "slides": "6-13"
+      }
+    },
+    {
+      "id": "M014",
+      "topic": 2,
+      "prompt": "Proses pemenuhan pesanan melibatkan penjualan, gudang, dan pengiriman. Mengapa ia disebut proses lintas fungsi?",
+      "options": [
+        "Hanya satu manajer yang mengawasi",
+        "Semua tugas dilakukan pelanggan",
+        "Proses tidak menghasilkan layanan",
+        "Kegiatannya melintasi lebih dari satu area fungsional",
+        "Seluruh langkah harus memakai satu perangkat"
+      ],
+      "answer": 3,
+      "explanation": "Proses bisnis lintas fungsi mengoordinasikan aktivitas dari beberapa unit untuk menghasilkan nilai.",
+      "source": {
+        "id": "t2-7780094bc380",
+        "topic": 2,
+        "slides": "3-7"
+      }
+    },
+    {
+      "id": "M015",
+      "topic": 2,
+      "prompt": "Sistem baru mempercepat pengisian formulir lama tanpa mengubah alur kerjanya. Tingkat perubahan ini adalah ...",
+      "options": [
+        "Paradigm shift",
+        "Business process redesign",
+        "Outsourcing",
+        "Social business",
+        "Automation"
+      ],
+      "answer": 4,
+      "explanation": "Automation memakai TI untuk menjalankan langkah yang sama dengan lebih cepat.",
+      "source": {
+        "id": "t2-7780094bc380",
+        "topic": 2,
+        "slides": "8-15"
+      }
+    },
+    {
+      "id": "M016",
+      "topic": 2,
+      "prompt": "Tim mengurangi kesalahan proses yang sudah berjalan melalui TQM dan Six Sigma. Ini adalah ...",
+      "options": [
+        "Rationalization of procedures",
+        "Paradigm shift",
+        "Disintermediation",
+        "Executive support",
+        "Crowdsourcing"
+      ],
+      "answer": 0,
+      "explanation": "Rationalization menyempurnakan prosedur yang ada untuk mengurangi kesalahan dan pemborosan.",
+      "source": {
+        "id": "t2-7780094bc380",
+        "topic": 2,
+        "slides": "8-15"
+      }
+    },
+    {
+      "id": "M017",
+      "topic": 2,
+      "prompt": "Organisasi meninggalkan alur pelayanan lama dan merancang alur baru dari awal, tetapi tetap melayani bisnis yang sama. Ini paling tepat disebut ...",
+      "options": [
+        "Automation",
+        "Business process redesign",
+        "Routine TPS",
+        "Paradigm shift",
+        "Data warehousing"
+      ],
+      "answer": 1,
+      "explanation": "BPR merombak proses secara radikal; paradigm shift mengubah hakikat bisnis.",
+      "source": {
+        "id": "t2-7780094bc380",
+        "topic": 2,
+        "slides": "14-20"
+      }
+    },
+    {
+      "id": "M018",
+      "topic": 2,
+      "prompt": "Urutan lifecycle BPM pada slide adalah ...",
+      "options": [
+        "Desain to-be → implementasi → pilih proses → ukur → analisis as-is",
+        "Ukur → implementasi → pilih proses → desain to-be → analisis as-is",
+        "Pilih proses → analisis as-is → desain to-be → implementasi → ukur",
+        "Pilih vendor → beli server → pasang aplikasi → audit → hapus proses",
+        "Analisis as-is → ukur → pilih proses → implementasi → desain to-be"
+      ],
+      "answer": 2,
+      "explanation": "BPM dimulai dari pemilihan proses lalu analisis kondisi kini, desain baru, implementasi, dan pemantauan.",
+      "source": {
+        "id": "t2-7780094bc380",
+        "topic": 2,
+        "slides": "16-18"
+      }
+    },
+    {
+      "id": "M019",
+      "topic": 2,
+      "prompt": "Sistem yang mencatat penjualan kasir harian dan pembayaran gaji rutin adalah ...",
+      "options": [
+        "Executive support system (ESS)",
+        "Decision-support system (DSS)",
+        "Knowledge management system (KMS)",
+        "Transaction processing system (TPS)",
+        "Strategic planning system"
+      ],
+      "answer": 3,
+      "explanation": "TPS merekam transaksi operasional yang rutin dan berulang.",
+      "source": {
+        "id": "t2-7780094bc380",
+        "topic": 2,
+        "slides": "21-23"
+      }
+    },
+    {
+      "id": "M020",
+      "topic": 2,
+      "prompt": "Laporan penjualan mingguan terjadwal untuk manajer wilayah paling cocok disediakan oleh ...",
+      "options": [
+        "Executive support system (ESS)",
+        "Decision-support system (DSS)",
+        "Domain name system (DNS)",
+        "Supply chain management (SCM)",
+        "Management information system (MIS)"
+      ],
+      "answer": 4,
+      "explanation": "MIS merangkum data transaksi menjadi laporan rutin bagi manajemen menengah.",
+      "source": {
+        "id": "t2-7780094bc380",
+        "topic": 2,
+        "slides": "24-30"
+      }
+    },
+    {
+      "id": "M021",
+      "topic": 2,
+      "prompt": "Manajer mensimulasikan perubahan margin jika harga diturunkan 15 persen. Sistem yang paling sesuai adalah ...",
+      "options": [
+        "Decision-support system (DSS)",
+        "Payroll TPS",
+        "Executive support system (ESS)",
+        "Intranet berita",
+        "Sistem DNS"
+      ],
+      "answer": 0,
+      "explanation": "DSS menangani keputusan semi-terstruktur melalui model dan analisis what-if.",
+      "source": {
+        "id": "t2-7780094bc380",
+        "topic": 2,
+        "slides": "27-30"
+      }
+    },
+    {
+      "id": "M022",
+      "topic": 2,
+      "prompt": "CEO meninjau dashboard KPI bersama tren ekonomi dan gerak pesaing untuk memilih arah bisnis lima tahun. Sistem utamanya adalah ...",
+      "options": [
+        "Payroll TPS",
+        "Executive support system (ESS)",
+        "Sistem manajemen file tradisional",
+        "Router",
+        "Sistem absensi harian"
+      ],
+      "answer": 1,
+      "explanation": "ESS mendukung keputusan strategis tak terstruktur dengan ringkasan internal dan data eksternal.",
+      "source": {
+        "id": "t2-7780094bc380",
+        "topic": 2,
+        "slides": "31-34"
+      }
+    },
+    {
+      "id": "M023",
+      "topic": 2,
+      "prompt": "Aplikasi yang menyatukan keuangan, SDM, penjualan, dan produksi dalam satu sistem adalah ...",
+      "options": [
+        "Customer relationship management (CRM)",
+        "Supply chain management (SCM)",
+        "Enterprise resource planning (ERP)",
+        "Virtual private network (VPN)",
+        "Data mining"
+      ],
+      "answer": 2,
+      "explanation": "ERP mengintegrasikan proses internal lintas fungsi.",
+      "source": {
+        "id": "t2-7780094bc380",
+        "topic": 2,
+        "slides": "35-37"
+      }
+    },
+    {
+      "id": "M024",
+      "topic": 2,
+      "prompt": "Sistem berbagi data pesanan, produksi, stok, dan pengiriman dengan pemasok terutama termasuk ...",
+      "options": [
+        "Management information system (MIS)",
+        "Customer relationship management (CRM)",
+        "Trademark management",
+        "Supply chain management (SCM)",
+        "Executive support system (ESS)"
+      ],
+      "answer": 3,
+      "explanation": "SCM mengoordinasikan hubungan dan aliran informasi dalam rantai pasok.",
+      "source": {
+        "id": "t2-7780094bc380",
+        "topic": 2,
+        "slides": "35-37"
+      }
+    },
+    {
+      "id": "M025",
+      "topic": 2,
+      "prompt": "Manakah relasi e-commerce dan e-business yang tepat?",
+      "options": [
+        "E-business hanya mencakup pembayaran daring",
+        "E-commerce selalu mencakup semua proses internal organisasi",
+        "Keduanya hanya berlaku untuk pemerintah",
+        "E-commerce adalah nama lain jaringan intranet",
+        "E-commerce adalah bagian transaksi jual beli dalam e-business"
+      ],
+      "answer": 4,
+      "explanation": "E-business mencakup proses digital yang lebih luas; e-commerce berfokus pada transaksi pasar.",
+      "source": {
+        "id": "t2-7780094bc380",
+        "topic": 2,
+        "slides": "35-40"
+      }
+    },
+    {
+      "id": "M026",
+      "topic": 2,
+      "prompt": "Tim tersebar di dua zona waktu perlu menyunting dokumen bersama tanpa hadir serentak. Kriteria awal memilih alat adalah ...",
+      "options": [
+        "Kebutuhan kolaborasi lintas lokasi dan waktu tidak serempak",
+        "Harga perangkat tertinggi",
+        "Jumlah logo vendor paling banyak",
+        "Jenis prosesor tiap anggota",
+        "Banyaknya jabatan manajerial"
+      ],
+      "answer": 0,
+      "explanation": "Matriks waktu-ruang membantu mencocokkan alat dengan pola kolaborasi yang nyata.",
+      "source": {
+        "id": "t2-7780094bc380",
+        "topic": 2,
+        "slides": "41-57"
+      }
+    },
+    {
+      "id": "M027",
+      "topic": 2,
+      "prompt": "Dewan menetapkan kebijakan, risiko, dan arah TI, sedangkan manajer TI menjalankan operasi harian. Ini membedakan ...",
+      "options": [
+        "CRM dan SCM",
+        "IT governance dan IT management",
+        "TPS dan MIS",
+        "Intranet dan extranet",
+        "Automation dan BPR"
+      ],
+      "answer": 1,
+      "explanation": "Governance menentukan arah dan akuntabilitas; management membuat keputusan operasional.",
+      "source": {
+        "id": "t2-7780094bc380",
+        "topic": 2,
+        "slides": "58-64"
+      }
+    },
+    {
+      "id": "M028",
+      "topic": 3,
+      "prompt": "Manakah contoh technical view organisasi?",
+      "options": [
+        "Membaca hak dan kewajiban yang diperebutkan",
+        "Memetakan konflik politik informal",
+        "Mengubah input sumber daya melalui proses menjadi output",
+        "Menjelaskan asumsi budaya yang tidak tertulis",
+        "Menilai resistensi akibat hilangnya kewenangan"
+      ],
+      "answer": 2,
+      "explanation": "Technical view memandang organisasi sebagai sistem produksi input-proses-output.",
+      "source": {
+        "id": "t3-4756f26e5d69",
+        "topic": 3,
+        "slides": "3-5"
+      }
+    },
+    {
+      "id": "M029",
+      "topic": 3,
+      "prompt": "Mengapa behavioral view penting ketika sistem baru diterapkan?",
+      "options": [
+        "Sistem hanya menambah kapasitas disk",
+        "Setiap orang memiliki kepentingan yang identik",
+        "Harga server menentukan budaya",
+        "Sistem dapat mengubah hak, kewajiban, dan pengaruh orang dalam organisasi",
+        "Semua proses bisnis selalu tetap"
+      ],
+      "answer": 3,
+      "explanation": "Behavioral view menyoroti dampak perubahan pada hubungan sosial dan kekuasaan.",
+      "source": {
+        "id": "t3-4756f26e5d69",
+        "topic": 3,
+        "slides": "3-5"
+      }
+    },
+    {
+      "id": "M030",
+      "topic": 3,
+      "prompt": "Aturan berulang untuk menangani pesanan yang biasa terjadi disebut ...",
+      "options": [
+        "Paradigm shift",
+        "Value web",
+        "Threat of substitute",
+        "Digital edge",
+        "Routine atau SOP"
+      ],
+      "answer": 4,
+      "explanation": "Routine adalah praktik dan prosedur untuk situasi operasional yang berulang.",
+      "source": {
+        "id": "t3-4756f26e5d69",
+        "topic": 3,
+        "slides": "6-9"
+      }
+    },
+    {
+      "id": "M031",
+      "topic": 3,
+      "prompt": "Manajer menolak sistem baru karena laporan langsung ke atas akan mengurangi kendalinya. Hambatan paling relevan adalah ...",
+      "options": [
+        "Organizational politics",
+        "Moore’s Law",
+        "Metcalfe’s Law",
+        "Cloud elasticity",
+        "Data mining"
+      ],
+      "answer": 0,
+      "explanation": "Perubahan sistem dapat menggeser kewenangan dan memicu kepentingan politik organisasi.",
+      "source": {
+        "id": "t3-4756f26e5d69",
+        "topic": 3,
+        "slides": "8-9"
+      }
+    },
+    {
+      "id": "M032",
+      "topic": 3,
+      "prompt": "IS membuat satu manajer dapat mengawasi lebih banyak pekerja dengan data langsung. Dampak struktur yang mungkin adalah ...",
+      "options": [
+        "Lapisan manajemen pasti bertambah",
+        "Hierarki menjadi lebih datar",
+        "Semua pekerja kehilangan keahlian",
+        "Pemasok menjadi pelanggan",
+        "Produk fisik berubah menjadi paten"
+      ],
+      "answer": 1,
+      "explanation": "Akses informasi dan biaya pengawasan yang lebih rendah dapat mengurangi lapisan organisasi.",
+      "source": {
+        "id": "t3-4756f26e5d69",
+        "topic": 3,
+        "slides": "13-17"
+      }
+    },
+    {
+      "id": "M033",
+      "topic": 3,
+      "prompt": "Empat unsur yang perlu ditangani bersama agar perubahan IS berpeluang berhasil adalah ...",
+      "options": [
+        "Harga, iklan, merek, dan diskon",
+        "CPU, RAM, disk, dan monitor",
+        "Teknologi, tugas, struktur, dan orang",
+        "Paten, merek, hak cipta, dan rahasia dagang",
+        "LAN, CAN, MAN, dan WAN"
+      ],
+      "answer": 2,
+      "explanation": "Materi menekankan perubahan bersama pada teknologi, task, structure, dan people.",
+      "source": {
+        "id": "t3-4756f26e5d69",
+        "topic": 3,
+        "slides": "16"
+      }
+    },
+    {
+      "id": "M034",
+      "topic": 3,
+      "prompt": "Pelanggan dapat dengan mudah membandingkan harga banyak penjual. Kekuatan Porter yang meningkat adalah ...",
+      "options": [
+        "Daya tawar pemasok",
+        "Hambatan keluar industri",
+        "Nilai patent",
+        "Daya tawar pelanggan",
+        "Kekuatan pegawai"
+      ],
+      "answer": 3,
+      "explanation": "Transparansi harga dan biaya pindah yang rendah meningkatkan bargaining power pelanggan.",
+      "source": {
+        "id": "t3-4756f26e5d69",
+        "topic": 3,
+        "slides": "18-19"
+      }
+    },
+    {
+      "id": "M035",
+      "topic": 3,
+      "prompt": "Kereta cepat menawarkan cara lain memenuhi kebutuhan perjalanan yang sama dengan penerbangan. Dalam Five Forces, kereta adalah ...",
+      "options": [
+        "Pemasok bahan bakar",
+        "Pelanggan korporat",
+        "Pesaing identik dalam industri pesawat",
+        "Aktivitas pendukung",
+        "Produk substitusi"
+      ],
+      "answer": 4,
+      "explanation": "Substitusi memenuhi kebutuhan yang sama melalui kategori layanan berbeda.",
+      "source": {
+        "id": "t3-4756f26e5d69",
+        "topic": 3,
+        "slides": "18-19"
+      }
+    },
+    {
+      "id": "M036",
+      "topic": 3,
+      "prompt": "Perusahaan memakai IS untuk melayani kelompok pelanggan sempit dengan kebutuhan khusus. Strategi yang paling tepat adalah ...",
+      "options": [
+        "Focus on market niche",
+        "Mass production tanpa segmentasi",
+        "Menaikkan semua biaya transaksi",
+        "Menghapus data pelanggan",
+        "Memperkuat daya tawar pemasok"
+      ],
+      "answer": 0,
+      "explanation": "Fokus ceruk memakai informasi untuk melayani segmen yang ditentukan dengan baik.",
+      "source": {
+        "id": "t3-4756f26e5d69",
+        "topic": 3,
+        "slides": "20-23"
+      }
+    },
+    {
+      "id": "M037",
+      "topic": 3,
+      "prompt": "Dalam value chain, penerimaan dan penyimpanan bahan baku termasuk ...",
+      "options": [
+        "Outbound logistics",
+        "Inbound logistics",
+        "Service",
+        "Human resources",
+        "Procurement sebagai aktivitas primer"
+      ],
+      "answer": 1,
+      "explanation": "Inbound logistics menangani masuknya input untuk operasi.",
+      "source": {
+        "id": "t3-4756f26e5d69",
+        "topic": 3,
+        "slides": "24-26"
+      }
+    },
+    {
+      "id": "M038",
+      "topic": 3,
+      "prompt": "Aktivitas pengadaan dan pengembangan teknologi dalam value chain tergolong ...",
+      "options": [
+        "Primary activities",
+        "Produk substitusi",
+        "Support activities",
+        "Transaksi pelanggan",
+        "Paradigm shift"
+      ],
+      "answer": 2,
+      "explanation": "Pengadaan dan teknologi mendukung aktivitas primer dalam rantai nilai.",
+      "source": {
+        "id": "t3-4756f26e5d69",
+        "topic": 3,
+        "slides": "24-26"
+      }
+    },
+    {
+      "id": "M039",
+      "topic": 3,
+      "prompt": "Dua organisasi memakai sistem bersama untuk menukar data pesanan secara elektronik. Istilah yang sesuai adalah ...",
+      "options": [
+        "Intranet personal",
+        "Payroll TPS tunggal",
+        "Program-data dependence",
+        "Inter-organizational system (IOS)",
+        "Sistem operasi desktop"
+      ],
+      "answer": 3,
+      "explanation": "IOS menghubungkan dua atau lebih organisasi; EDI adalah salah satu mekanisme pertukaran.",
+      "source": {
+        "id": "t3-4756f26e5d69",
+        "topic": 3,
+        "slides": "28-36"
+      }
+    },
+    {
+      "id": "M040",
+      "topic": 3,
+      "prompt": "Urutan tiga langkah meraih digital edge dalam slide adalah ...",
+      "options": [
+        "Buy cloud → buy router → hire designer",
+        "Write code → launch ads → collect patents",
+        "Outsource sales → close stores → expand offices",
+        "Measure bandwidth → buy servers → create SOP",
+        "Identify digital value → select the right edge → become a digital organization"
+      ],
+      "answer": 4,
+      "explanation": "Slide digital edge memberi urutan identifikasi nilai, pemilihan model, lalu pembangunan organisasi digital.",
+      "source": {
+        "id": "t3-4756f26e5d69",
+        "topic": 3,
+        "slides": "31-36"
+      }
+    },
+    {
+      "id": "M041",
+      "topic": 3,
+      "prompt": "Apa urutan utama strategic planning menurut materi?",
+      "options": [
+        "Assessment → strategy → execution",
+        "Execution → assessment → strategy",
+        "Strategy → execution → assessment",
+        "Technology purchase → outsourcing → staffing",
+        "SWOT → patent → licensing"
+      ],
+      "answer": 0,
+      "explanation": "Rencana strategis menilai situasi, menentukan strategi, lalu menjalankan dan mengevaluasinya.",
+      "source": {
+        "id": "t3-4756f26e5d69",
+        "topic": 3,
+        "slides": "37-44"
+      }
+    },
+    {
+      "id": "M042",
+      "topic": 4,
+      "prompt": "Blueprint logis yang menggambarkan sistem, relasi, standar, dan aliran data organisasi disebut ...",
+      "options": [
+        "IT infrastructure fisik",
+        "IT architecture",
+        "Data center",
+        "Total cost of ownership",
+        "Software outsourcing"
+      ],
+      "answer": 1,
+      "explanation": "Arsitektur TI adalah rancangan logis; infrastruktur menerapkannya dalam sumber daya nyata.",
+      "source": {
+        "id": "t4-7b157e0a711e",
+        "topic": 4,
+        "slides": "3-8"
+      }
+    },
+    {
+      "id": "M043",
+      "topic": 4,
+      "prompt": "Strategi bank mensyaratkan saldo yang konsisten di ATM dan teller secara real-time. Langkah awal yang paling tepat adalah ...",
+      "options": [
+        "Beli server tercepat tanpa memetakan proses",
+        "Pisahkan saldo untuk tiap channel secara permanen",
+        "Turunkan kebutuhan sistem dari strategi bisnis ke arsitektur TI",
+        "Abaikan aliran data antar channel",
+        "Pilih aplikasi berdasarkan warna antarmuka"
+      ],
+      "answer": 2,
+      "explanation": "Catatan kelas dan slide menekankan arsitektur mengikuti tujuan bisnis dan aliran data yang dibutuhkan.",
+      "source": {
+        "id": "t4-7b157e0a711e",
+        "topic": 4,
+        "slides": "3-8"
+      }
+    },
+    {
+      "id": "M044",
+      "topic": 4,
+      "prompt": "Dalam Zachman Framework, perspektif yang menetapkan cakupan dan visi enterprise berada pada peran ...",
+      "options": [
+        "Programmer",
+        "User",
+        "Database administrator",
+        "Planner",
+        "Network operator"
+      ],
+      "answer": 3,
+      "explanation": "Planner mendefinisikan scope dan visi pada tingkat tertinggi.",
+      "source": {
+        "id": "t4-7b157e0a711e",
+        "topic": 4,
+        "slides": "5-7"
+      }
+    },
+    {
+      "id": "M045",
+      "topic": 4,
+      "prompt": "Menurut Metcalfe dalam materi, pertambahan anggota jaringan terutama meningkatkan ...",
+      "options": [
+        "Jumlah paten perusahaan secara otomatis",
+        "Panjang kabel tiap anggota",
+        "Ukuran file transaksi",
+        "Biaya server per pengguna tanpa batas",
+        "Nilai atau kegunaan jaringan"
+      ],
+      "answer": 4,
+      "explanation": "Efek jaringan menjelaskan mengapa nilai jaringan tumbuh seiring anggota bertambah.",
+      "source": {
+        "id": "t4-7b157e0a711e",
+        "topic": 4,
+        "slides": "9-15"
+      }
+    },
+    {
+      "id": "M046",
+      "topic": 4,
+      "prompt": "Standar teknologi penting bagi infrastruktur karena ...",
+      "options": [
+        "Memungkinkan kompatibilitas dan skala ekonomi",
+        "Menghapus kebutuhan keamanan",
+        "Menjamin semua vendor menjual harga sama",
+        "Mengganti tujuan bisnis",
+        "Membuat semua perangkat bekerja tanpa jaringan"
+      ],
+      "answer": 0,
+      "explanation": "Standar memungkinkan produk berkomunikasi dan produsen berfokus pada platform kompatibel.",
+      "source": {
+        "id": "t4-7b157e0a711e",
+        "topic": 4,
+        "slides": "9-15"
+      }
+    },
+    {
+      "id": "M047",
+      "topic": 4,
+      "prompt": "Satu server fisik menjalankan beberapa sistem operasi sebagai mesin terpisah. Teknologi utamanya adalah ...",
+      "options": [
+        "RFID",
+        "Virtualization",
+        "Data mining",
+        "Trade secret",
+        "SEO"
+      ],
+      "answer": 1,
+      "explanation": "Virtualisasi menyajikan beberapa sumber daya logis di atas perangkat fisik yang sama.",
+      "source": {
+        "id": "t4-7b157e0a711e",
+        "topic": 4,
+        "slides": "18-21"
+      }
+    },
+    {
+      "id": "M048",
+      "topic": 4,
+      "prompt": "Kapasitas cloud dapat dinaikkan dan diturunkan dengan cepat mengikuti permintaan. Ciri ini disebut ...",
+      "options": [
+        "Program-data dependence",
+        "Fixed hierarchy",
+        "Rapid elasticity",
+        "Data redundancy",
+        "Disintermediation"
+      ],
+      "answer": 2,
+      "explanation": "Rapid elasticity adalah salah satu karakteristik cloud pada slide.",
+      "source": {
+        "id": "t4-7b157e0a711e",
+        "topic": 4,
+        "slides": "22-25"
+      }
+    },
+    {
+      "id": "M049",
+      "topic": 4,
+      "prompt": "Tim menyewa prosesor, storage, dan jaringan lalu memasang sistem operasinya sendiri. Model layanan ini adalah ...",
+      "options": [
+        "SaaS",
+        "PaaS",
+        "CRM",
+        "IaaS",
+        "KMS"
+      ],
+      "answer": 3,
+      "explanation": "IaaS menyediakan sumber daya infrastruktur yang dikelola lebih lanjut oleh pelanggan.",
+      "source": {
+        "id": "t4-7b157e0a711e",
+        "topic": 4,
+        "slides": "23-25"
+      }
+    },
+    {
+      "id": "M050",
+      "topic": 4,
+      "prompt": "Pengembang mendapat runtime dan platform untuk membangun aplikasi tanpa mengelola server dasar. Modelnya adalah ...",
+      "options": [
+        "IaaS",
+        "SaaS",
+        "TPS",
+        "VPN",
+        "PaaS"
+      ],
+      "answer": 4,
+      "explanation": "PaaS menyediakan platform pengembangan dan deployment.",
+      "source": {
+        "id": "t4-7b157e0a711e",
+        "topic": 4,
+        "slides": "23-25"
+      }
+    },
+    {
+      "id": "M051",
+      "topic": 4,
+      "prompt": "Pengguna langsung memakai aplikasi email yang dihost penyedia lewat browser. Modelnya adalah ...",
+      "options": [
+        "SaaS",
+        "IaaS",
+        "PaaS",
+        "Cluster computing",
+        "Grid computing"
+      ],
+      "answer": 0,
+      "explanation": "SaaS memberi aplikasi siap pakai sebagai layanan.",
+      "source": {
+        "id": "t4-7b157e0a711e",
+        "topic": 4,
+        "slides": "23-26"
+      }
+    },
+    {
+      "id": "M052",
+      "topic": 4,
+      "prompt": "Kamera memproses deteksi gerak dekat lokasi perangkat dan hanya mengirim ringkasan ke cloud. Pendekatan ini adalah ...",
+      "options": [
+        "Mass digital storage",
+        "Edge computing",
+        "Software outsourcing",
+        "Quantum computing",
+        "Data mart"
+      ],
+      "answer": 1,
+      "explanation": "Edge mengerjakan pemrosesan dekat sumber data untuk mengurangi transfer dan latensi.",
+      "source": {
+        "id": "t4-7b157e0a711e",
+        "topic": 4,
+        "slides": "26"
+      }
+    },
+    {
+      "id": "M053",
+      "topic": 4,
+      "prompt": "Sekumpulan komputer serupa dalam satu data center bekerja sebagai satu sistem untuk kinerja dan ketersediaan. Ini adalah ...",
+      "options": [
+        "Grid computing tersebar longgar",
+        "Single-user PC",
+        "Cluster computing",
+        "Intranet",
+        "Trade secret"
+      ],
+      "answer": 2,
+      "explanation": "Cluster menggabungkan node yang terhubung erat agar tugas bisa dibagi dan dialihkan.",
+      "source": {
+        "id": "t4-7b157e0a711e",
+        "topic": 4,
+        "slides": "30-32"
+      }
+    },
+    {
+      "id": "M054",
+      "topic": 4,
+      "prompt": "Sebuah situs menggabungkan data propertinya dengan API peta eksternal menjadi tampilan baru. Hasil gabungan ini disebut ...",
+      "options": [
+        "Patent",
+        "Data dictionary",
+        "DNS",
+        "Mashup",
+        "Six Sigma"
+      ],
+      "answer": 3,
+      "explanation": "Mashup menggabungkan komponen atau layanan software menjadi aplikasi khusus.",
+      "source": {
+        "id": "t4-7b157e0a711e",
+        "topic": 4,
+        "slides": "36-42"
+      }
+    },
+    {
+      "id": "M055",
+      "topic": 4,
+      "prompt": "Dalam memilih membeli server atau menyewa layanan, metode untuk menghitung biaya langsung dan tidak langsung adalah ...",
+      "options": [
+        "Porter Five Forces saja",
+        "Metcalfe’s Law",
+        "OLAP slice-and-dice",
+        "Data dictionary",
+        "Total cost of ownership (TCO)"
+      ],
+      "answer": 4,
+      "explanation": "TCO membantu membandingkan biaya teknologi sepanjang masa penggunaan, bukan hanya harga beli.",
+      "source": {
+        "id": "t4-7b157e0a711e",
+        "topic": 4,
+        "slides": "43-49"
+      }
+    },
+    {
+      "id": "M056",
+      "topic": 5,
+      "prompt": "Urutan hierarki data dari terkecil hingga kumpulan terorganisasi adalah ...",
+      "options": [
+        "Bit → byte → field → record → file → database",
+        "Byte → bit → record → field → database → file",
+        "Field → bit → byte → file → record → database",
+        "Database → file → record → field → byte → bit",
+        "Bit → record → byte → field → database → file"
+      ],
+      "answer": 0,
+      "explanation": "Slide organisasi file menempatkan bit, byte, field, record, file, kemudian database.",
+      "source": {
+        "id": "t5-60b943493aea",
+        "topic": 5,
+        "slides": "3-8"
+      }
+    },
+    {
+      "id": "M057",
+      "topic": 5,
+      "prompt": "Data pelanggan disalin ke aplikasi penjualan dan layanan, lalu nilainya berbeda setelah satu sisi diubah. Masalah utamanya adalah ...",
+      "options": [
+        "Rapid elasticity",
+        "Data redundancy dan inconsistency",
+        "Metcalfe effect",
+        "Edge processing",
+        "Semantic search"
+      ],
+      "answer": 1,
+      "explanation": "Salinan berulang menimbulkan redundansi dan ketidaksesuaian nilai.",
+      "source": {
+        "id": "t5-60b943493aea",
+        "topic": 5,
+        "slides": "7-10"
+      }
+    },
+    {
+      "id": "M058",
+      "topic": 5,
+      "prompt": "Apa arti program-data dependence?",
+      "options": [
+        "Semua aplikasi mengakses skema bersama",
+        "Data selalu tersedia untuk kueri ad hoc",
+        "Struktur data terikat pada program yang memeliharanya",
+        "Tabel memiliki primary key",
+        "Penyimpanan berpindah ke cloud"
+      ],
+      "answer": 2,
+      "explanation": "Pada file tradisional, perubahan struktur data dapat menuntut perubahan program.",
+      "source": {
+        "id": "t5-60b943493aea",
+        "topic": 5,
+        "slides": "8-10"
+      }
+    },
+    {
+      "id": "M059",
+      "topic": 5,
+      "prompt": "Fungsi utama DBMS dalam organisasi adalah ...",
+      "options": [
+        "Menghilangkan kebutuhan aturan kualitas data",
+        "Menggantikan semua keputusan manajemen",
+        "Menjadikan setiap file bebas skema tanpa batas",
+        "Mengelola data bersama dan menyediakan akses terkendali bagi aplikasi",
+        "Menghapus kebutuhan backup"
+      ],
+      "answer": 3,
+      "explanation": "DBMS mengurangi file terpisah dan memberi akses terpusat, tetapi governance tetap diperlukan.",
+      "source": {
+        "id": "t5-60b943493aea",
+        "topic": 5,
+        "slides": "9-12"
+      }
+    },
+    {
+      "id": "M060",
+      "topic": 5,
+      "prompt": "Dalam relational DBMS, hubungan antar tabel paling lazim dinyatakan dengan ...",
+      "options": [
+        "SSID dan password",
+        "IP dan MAC",
+        "CPU dan RAM",
+        "URL dan HTML",
+        "Primary key dan foreign key"
+      ],
+      "answer": 4,
+      "explanation": "Kunci mengidentifikasi baris dan menghubungkan tabel yang berelasi.",
+      "source": {
+        "id": "t5-60b943493aea",
+        "topic": 5,
+        "slides": "11-15"
+      }
+    },
+    {
+      "id": "M061",
+      "topic": 5,
+      "prompt": "Berkas yang mendefinisikan elemen data dan karakteristiknya disebut ...",
+      "options": [
+        "Data dictionary",
+        "Data mart",
+        "VPN tunnel",
+        "Web crawler",
+        "Digital dashboard"
+      ],
+      "answer": 0,
+      "explanation": "Data dictionary menyimpan definisi elemen data sebagai bagian kemampuan DBMS.",
+      "source": {
+        "id": "t5-60b943493aea",
+        "topic": 5,
+        "slides": "12-15"
+      }
+    },
+    {
+      "id": "M062",
+      "topic": 5,
+      "prompt": "Saat mendesain database, model abstrak relasi dan kebutuhan data dibuat sebelum memutuskan cara penyimpanan fisik. Tahap awal itu adalah ...",
+      "options": [
+        "Physical atau internal design",
+        "Conceptual atau logical design",
+        "Data cleansing pascaimplementasi",
+        "Pengadaan kabel backbone",
+        "SEM campaign"
+      ],
+      "answer": 1,
+      "explanation": "Desain konseptual menjelaskan struktur logis, sedangkan desain fisik menentukan implementasi.",
+      "source": {
+        "id": "t5-60b943493aea",
+        "topic": 5,
+        "slides": "14-15"
+      }
+    },
+    {
+      "id": "M063",
+      "topic": 5,
+      "prompt": "Data dokumen dengan atribut yang bervariasi dan kebutuhan skala terdistribusi lebih cocok ditangani oleh ...",
+      "options": [
+        "File tradisional per departemen",
+        "Trademark registry",
+        "Non-relational atau NoSQL DBMS",
+        "Hub Layer 1",
+        "ESS dashboard saja"
+      ],
+      "answer": 2,
+      "explanation": "NoSQL memakai model lebih lentur bagi data semi-terstruktur dan penyimpanan terdistribusi.",
+      "source": {
+        "id": "t5-60b943493aea",
+        "topic": 5,
+        "slides": "16-18"
+      }
+    },
+    {
+      "id": "M064",
+      "topic": 5,
+      "prompt": "Repositori yang menyimpan data kini dan historis untuk analisis lintas perusahaan adalah ...",
+      "options": [
+        "Data mart khusus satu kelompok",
+        "TPS kasir tunggal",
+        "DNS cache",
+        "Data warehouse",
+        "Trade secret"
+      ],
+      "answer": 3,
+      "explanation": "Warehouse mengintegrasikan data historis yang berguna untuk pengambilan keputusan.",
+      "source": {
+        "id": "t5-60b943493aea",
+        "topic": 5,
+        "slides": "23-24"
+      }
+    },
+    {
+      "id": "M065",
+      "topic": 5,
+      "prompt": "Subset warehouse yang difokuskan pada pengguna pemasaran disebut ...",
+      "options": [
+        "Data warehouse seluruh perusahaan",
+        "Relational key",
+        "DMZ",
+        "Packet",
+        "Data mart"
+      ],
+      "answer": 4,
+      "explanation": "Data mart adalah bagian data yang lebih terarah untuk kebutuhan kelompok tertentu.",
+      "source": {
+        "id": "t5-60b943493aea",
+        "topic": 5,
+        "slides": "23-24"
+      }
+    },
+    {
+      "id": "M066",
+      "topic": 5,
+      "prompt": "Analis melihat penjualan menurut produk, wilayah, dan waktu lalu mengubah sudut pandang secara interaktif. Alatnya adalah ...",
+      "options": [
+        "OLAP",
+        "RFID",
+        "VPN",
+        "Trademark",
+        "Router"
+      ],
+      "answer": 0,
+      "explanation": "OLAP mendukung analisis multidimensi atas data yang sama.",
+      "source": {
+        "id": "t5-60b943493aea",
+        "topic": 5,
+        "slides": "30-34"
+      }
+    },
+    {
+      "id": "M067",
+      "topic": 5,
+      "prompt": "Sistem menemukan pola asosiasi tersembunyi pada banyak transaksi untuk memperkirakan perilaku berikutnya. Ini adalah ...",
+      "options": [
+        "OLAP yang hanya menampilkan irisan",
+        "Data mining",
+        "Data entry",
+        "Data dictionary",
+        "DNS resolution"
+      ],
+      "answer": 1,
+      "explanation": "Data mining mengekstraksi pola dan hubungan yang tidak langsung tampak dalam laporan.",
+      "source": {
+        "id": "t5-60b943493aea",
+        "topic": 5,
+        "slides": "30-34"
+      }
+    },
+    {
+      "id": "M068",
+      "topic": 5,
+      "prompt": "Arsitektur web yang menjaga database internal dari akses internet langsung adalah ...",
+      "options": [
+        "Browser → database internal secara langsung",
+        "Browser → hub → database tanpa kontrol akses",
+        "Browser → web server di DMZ → application/middleware → database internal",
+        "Database → internet publik → browser tanpa aplikasi",
+        "Browser → perangkat RFID → data mart tanpa server"
+      ],
+      "answer": 2,
+      "explanation": "Server publik di DMZ dan lapisan aplikasi memisahkan pengguna luar dari database internal.",
+      "source": {
+        "id": "t5-60b943493aea",
+        "topic": 5,
+        "slides": "35-40"
+      }
+    },
+    {
+      "id": "M069",
+      "topic": 6,
+      "prompt": "Perangkat yang meneruskan frame ke port tujuan berdasarkan MAC address adalah ...",
+      "options": [
+        "Hub",
+        "Router berbasis IP",
+        "Modem analog",
+        "Switch",
+        "DNS server"
+      ],
+      "answer": 3,
+      "explanation": "Switch bekerja pada data link layer dengan tabel alamat MAC.",
+      "source": {
+        "id": "t6-96e0fa7aa2fa",
+        "topic": 6,
+        "slides": "3-4"
+      }
+    },
+    {
+      "id": "M070",
+      "topic": 6,
+      "prompt": "Perangkat yang memilih jalur paket antarjaringan berdasarkan alamat IP adalah ...",
+      "options": [
+        "Hub",
+        "Switch Layer 2",
+        "RFID reader",
+        "Access point saja",
+        "Router"
+      ],
+      "answer": 4,
+      "explanation": "Router bekerja pada network layer dan menghubungkan jaringan berbeda.",
+      "source": {
+        "id": "t6-96e0fa7aa2fa",
+        "topic": 6,
+        "slides": "3-4"
+      }
+    },
+    {
+      "id": "M071",
+      "topic": 6,
+      "prompt": "Pesan digital dibagi menjadi paket, dikirim melalui jalur yang tersedia, lalu disusun lagi di tujuan. Teknik ini adalah ...",
+      "options": [
+        "Packet switching",
+        "Circuit leasing permanen",
+        "Data warehousing",
+        "Normalisasi",
+        "Crowdsourcing"
+      ],
+      "answer": 0,
+      "explanation": "Packet switching memecah pesan dan merakit ulang paket di tujuan.",
+      "source": {
+        "id": "t6-96e0fa7aa2fa",
+        "topic": 6,
+        "slides": "5-6"
+      }
+    },
+    {
+      "id": "M072",
+      "topic": 6,
+      "prompt": "Pada arsitektur 3-tier, komponen yang berada antara client dan database adalah ...",
+      "options": [
+        "Hub tanpa alamat",
+        "Application server",
+        "Kabel fiber saja",
+        "Browser cache saja",
+        "RFID tag"
+      ],
+      "answer": 1,
+      "explanation": "Lapisan aplikasi memproses permintaan client sebelum mengakses database.",
+      "source": {
+        "id": "t6-96e0fa7aa2fa",
+        "topic": 6,
+        "slides": "6-7"
+      }
+    },
+    {
+      "id": "M073",
+      "topic": 6,
+      "prompt": "Thin client terutama bertugas ...",
+      "options": [
+        "Menjalankan seluruh database lokal",
+        "Merutekan paket lintas WAN",
+        "Menampilkan antarmuka sementara logika aplikasi utama berjalan di server",
+        "Menetapkan kebijakan perusahaan",
+        "Mengganti DNS server"
+      ],
+      "answer": 2,
+      "explanation": "Thin client memusatkan sebagian besar pemrosesan dan pengelolaan data pada server.",
+      "source": {
+        "id": "t6-96e0fa7aa2fa",
+        "topic": 6,
+        "slides": "6-7"
+      }
+    },
+    {
+      "id": "M074",
+      "topic": 6,
+      "prompt": "Jaringan yang meliputi area kota menurut tabel slide disebut ...",
+      "options": [
+        "LAN",
+        "CAN",
+        "PAN",
+        "MAN",
+        "WAN global"
+      ],
+      "answer": 3,
+      "explanation": "MAN adalah metropolitan area network; LAN lebih lokal, CAN tingkat kampus, WAN lebih luas.",
+      "source": {
+        "id": "t6-96e0fa7aa2fa",
+        "topic": 6,
+        "slides": "9-10"
+      }
+    },
+    {
+      "id": "M075",
+      "topic": 6,
+      "prompt": "Pengguna mengetik nama domain; layanan yang menerjemahkannya menjadi alamat IP adalah ...",
+      "options": [
+        "FTP",
+        "HTML",
+        "RFID",
+        "SLA",
+        "DNS"
+      ],
+      "answer": 4,
+      "explanation": "Domain Name System memetakan nama domain ke alamat IP yang dipakai jaringan.",
+      "source": {
+        "id": "t6-96e0fa7aa2fa",
+        "topic": 6,
+        "slides": "11-14"
+      }
+    },
+    {
+      "id": "M076",
+      "topic": 6,
+      "prompt": "Apa fungsi Internet backbone?",
+      "options": [
+        "Menjadi jalur data utama yang menghubungkan jaringan berkapasitas besar",
+        "Menyimpan semua password pengguna",
+        "Mengganti semua jaringan lokal",
+        "Menyunting halaman web",
+        "Menjalankan aplikasi kasir"
+      ],
+      "answer": 0,
+      "explanation": "Backbone terdiri dari rute fisik dan router inti untuk pertukaran trafik besar.",
+      "source": {
+        "id": "t6-96e0fa7aa2fa",
+        "topic": 6,
+        "slides": "11-14"
+      }
+    },
+    {
+      "id": "M077",
+      "topic": 6,
+      "prompt": "Standar yang dipakai browser untuk meminta halaman dari web server adalah ...",
+      "options": [
+        "HTML sebagai protokol transport",
+        "HTTP",
+        "RFID",
+        "OLAP",
+        "Metcalfe"
+      ],
+      "answer": 1,
+      "explanation": "HTTP mengatur komunikasi permintaan dan respons halaman web.",
+      "source": {
+        "id": "t6-96e0fa7aa2fa",
+        "topic": 6,
+        "slides": "15-18"
+      }
+    },
+    {
+      "id": "M078",
+      "topic": 6,
+      "prompt": "Teknologi tag dan pembaca radio untuk melacak pergerakan barang adalah ...",
+      "options": [
+        "VPN",
+        "VoIP",
+        "RFID",
+        "OLAP",
+        "ESS"
+      ],
+      "answer": 2,
+      "explanation": "RFID memakai tag berisi data dan reader untuk identifikasi barang jarak dekat.",
+      "source": {
+        "id": "t6-96e0fa7aa2fa",
+        "topic": 6,
+        "slides": "23-26"
+      }
+    },
+    {
+      "id": "M079",
+      "topic": 6,
+      "prompt": "Karyawan mengakses jaringan internal kantor melalui kanal terenkripsi di internet publik. Teknologi yang sesuai adalah ...",
+      "options": [
+        "VoIP",
+        "WiMAX",
+        "Hub",
+        "VPN",
+        "Data mart"
+      ],
+      "answer": 3,
+      "explanation": "VPN membentuk jaringan privat aman di atas jaringan publik.",
+      "source": {
+        "id": "t6-96e0fa7aa2fa",
+        "topic": 6,
+        "slides": "15-17"
+      }
+    },
+    {
+      "id": "M080",
+      "topic": 6,
+      "prompt": "Tugas departemen IS terkait telekomunikasi yang paling tepat adalah ...",
+      "options": [
+        "Hanya membeli kabel dengan harga terendah",
+        "Menyerahkan seluruh keamanan kepada pengguna",
+        "Menghapus standar interoperabilitas",
+        "Mengganti keputusan bisnis dengan paket jaringan",
+        "Merancang arsitektur, mengelola operasi/biaya, dan mengikuti teknologi serta kebijakan"
+      ],
+      "answer": 4,
+      "explanation": "Slide merangkum tiga peran: architecture, management, dan mengikuti perkembangan teknologi/kebijakan.",
+      "source": {
+        "id": "t6-96e0fa7aa2fa",
+        "topic": 6,
+        "slides": "27-36"
+      }
+    }
+  ],
+  "essays": [
+    {
+      "id": "E01",
+      "topic": 2,
+      "prompt": "Sebuah ritel menyalin proses pemesanan manual ke aplikasi baru, tetapi pesanan masih melewati banyak persetujuan dan sering terlambat. Bedakan automation, rationalization, dan BPR. Rancang langkah perbaikan dengan lifecycle BPM.",
+      "source": {
+        "id": "t2-7780094bc380",
+        "topic": 2,
+        "slides": "3-20"
+      },
+      "rubric": [
+        {
+          "criterion": "Diagnosis automation",
+          "expected": "Aplikasi mempercepat atau mendigitalkan langkah lama tanpa mengubah alur persetujuan."
+        },
+        {
+          "criterion": "Bedakan rationalization dan BPR",
+          "expected": "Rationalization memperbaiki prosedur yang ada secara bertahap; BPR merancang ulang alur secara radikal."
+        },
+        {
+          "criterion": "Lifecycle BPM",
+          "expected": "Pilih proses, peta as-is, desain to-be, implementasikan, lalu ukur dan perbaiki."
+        },
+        {
+          "criterion": "Implikasi manusia dan metrik",
+          "expected": "Sebut adopsi/budaya dan ukuran seperti waktu siklus, kesalahan, atau keterlambatan."
+        }
+      ]
+    },
+    {
+      "id": "E02",
+      "topic": 3,
+      "prompt": "Perusahaan layanan kehilangan pelanggan setelah platform digital baru masuk. Gunakan Five Forces dan value chain untuk memilih dua intervensi IS. Jelaskan juga risiko organisasi saat perubahan diterapkan.",
+      "source": {
+        "id": "t3-4756f26e5d69",
+        "topic": 3,
+        "slides": "18-27",
+        "note_id": "t3-5c43f94b653a"
+      },
+      "rubric": [
+        {
+          "criterion": "Five Forces",
+          "expected": "Pilih dan jelaskan setidaknya dua kekuatan relevan, misalnya pendatang baru, substitusi, atau daya tawar pelanggan."
+        },
+        {
+          "criterion": "Value chain",
+          "expected": "Petakan intervensi pada aktivitas primer/pendukung yang tepat."
+        },
+        {
+          "criterion": "Dua intervensi IS",
+          "expected": "Usulkan dua tindakan yang menghubungkan mekanisme IS dengan nilai pelanggan, biaya, atau diferensiasi."
+        },
+        {
+          "criterion": "Risiko organisasi",
+          "expected": "Bahas resistensi, politik/budaya, serta perubahan tugas, struktur, teknologi, dan orang."
+        }
+      ]
+    },
+    {
+      "id": "E03",
+      "topic": 4,
+      "prompt": "Sebuah bank ingin saldo yang konsisten di ATM, teller, dan aplikasi seluler, sementara beban transaksi berubah tajam. Turunkan kebutuhan bisnis ke IT architecture, pilih model cloud yang relevan, dan jelaskan cara mengevaluasi investasinya.",
+      "source": {
+        "id": "t4-7b157e0a711e",
+        "topic": 4,
+        "slides": "3-8, 21-26, 43-49",
+        "note_id": "t4-6aad63c7440a"
+      },
+      "rubric": [
+        {
+          "criterion": "Tujuan dan arsitektur",
+          "expected": "Mulai dari kebutuhan saldo real-time/konsisten lintas channel lalu jelaskan blueprint data dan integrasi."
+        },
+        {
+          "criterion": "Infrastruktur dan cloud",
+          "expected": "Jelaskan implementasi infrastruktur dan alasan memilih IaaS/PaaS/SaaS yang sesuai, tanpa mencampur definisinya."
+        },
+        {
+          "criterion": "Skalabilitas dan risiko",
+          "expected": "Bahas elastisitas/skalabilitas, keamanan, ketersediaan, atau SLA."
+        },
+        {
+          "criterion": "Evaluasi investasi",
+          "expected": "Gunakan TCO dan sedikitnya dua faktor model investasi, misalnya strategi bisnis, kebutuhan pasar, biaya kini, atau pesaing."
+        }
+      ]
+    },
+    {
+      "id": "E04",
+      "topic": 5,
+      "prompt": "Data produk di sistem penjualan dan gudang berbeda, dan manajer membutuhkan analisis tren tiga tahun. Jelaskan akar masalah file tradisional, rancangan solusi DBMS dan BI, serta tata kelola kualitas data.",
+      "source": {
+        "id": "t5-60b943493aea",
+        "topic": 5,
+        "slides": "7-15, 21-24, 29-40",
+        "note_id": "t5-3e06ab7985a7"
+      },
+      "rubric": [
+        {
+          "criterion": "Akar masalah",
+          "expected": "Identifikasi redundansi dan inkonsistensi, serta kaitannya dengan file/sistem terpisah."
+        },
+        {
+          "criterion": "DBMS dan desain data",
+          "expected": "Usulkan data bersama dengan definisi/key/relasi atau data dictionary yang konsisten."
+        },
+        {
+          "criterion": "BI untuk tren",
+          "expected": "Jelaskan alur sumber → integrasi/ETL → warehouse/mart → OLAP atau analisis lain untuk tren historis."
+        },
+        {
+          "criterion": "Governance dan kualitas",
+          "expected": "Tetapkan information policy, pemilik/tanggung jawab, audit, cleansing, dan pemantauan kualitas."
+        }
+      ]
+    },
+    {
+      "id": "E05",
+      "topic": 6,
+      "prompt": "Kantor bertingkat mengalami Wi-Fi lemah dan karyawan jarak jauh perlu mengakses aplikasi internal. Rancang jalur komunikasi dari ISP sampai perangkat, jelaskan aliran paket, dan pilih pengamanan akses jarak jauh.",
+      "source": {
+        "id": "t6-96e0fa7aa2fa",
+        "topic": 6,
+        "slides": "3-17, 23-24, 36",
+        "note_id": "t6-1b1eebf6f2b8"
+      },
+      "rubric": [
+        {
+          "criterion": "Topologi fisik",
+          "expected": "Susun ISP/modem → router → switch bila perlu → access point per area/lantai → client."
+        },
+        {
+          "criterion": "Peran perangkat",
+          "expected": "Bedakan router berbasis IP, switch berbasis MAC, dan access point untuk Wi-Fi."
+        },
+        {
+          "criterion": "Aliran paket",
+          "expected": "Jelaskan pesan dipecah menjadi paket, dirutekan, lalu dirakit kembali."
+        },
+        {
+          "criterion": "Akses aman",
+          "expected": "Pilih VPN untuk karyawan jarak jauh dan sebut pengelolaan keamanan/kebijakan oleh departemen IS."
+        }
+      ]
+    }
+  ],
+  "topic_labels": {
+    "1": "IS dalam bisnis global",
+    "2": "E-business dan kolaborasi",
+    "3": "Organisasi dan strategi",
+    "4": "Infrastruktur TI",
+    "5": "Database dan BI",
+    "6": "Telekomunikasi"
+  }
+}
