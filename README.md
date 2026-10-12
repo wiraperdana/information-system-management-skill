@@ -37,4 +37,4 @@ Sinkronisasi membaca folder `Topik N`, menyalin PDF dan Markdown baru, dan mempe
 
 ## Repo publik
 
-Repo ini publik di `github.com/wiraperdana/information-system-management` dan **tidak memuat materi kuliah**. Slide dosen dan catatan kelas di `sources/topik-*/` diabaikan `.gitignore`. Yang terbit hanya skill, referensi, skrip, dan simulator UTS beserta set soalnya. `sources/manifest.json` tetap ikut sebagai inventaris nama berkas dan hash, supaya korpus lokal bisa dicocokkan. Pemakai lain membangun korpusnya sendiri dari materi kuliahnya dengan `scripts/sync_sources.py`.
+Repo ini publik di `github.com/wiraperdana/information-system-management-skill` dan **tidak memuat materi kuliah**. Slide dosen dan catatan kelas di `sources/topik-*/` diabaikan `.gitignore`. Yang terbit hanya skill, referensi, skrip, dan simulator UTS beserta set soalnya. `sources/manifest.json` tetap ikut sebagai inventaris nama berkas dan hash, supaya korpus lokal bisa dicocokkan. Pemakai lain membangun korpusnya sendiri dari materi kuliahnya dengan `scripts/sync_sources.py`.
