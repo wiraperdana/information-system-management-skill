@@ -22,12 +22,13 @@ Use this skill when Wira calls `$information-system-management` or asks for an M
 - Identify the business decision, organizational level, actors, process, information flow, and boundary to customers or partners.
 - Select the relevant model from the topic map. Define it at first use. Map each model element to case evidence, then state the operational or strategic implication and its limitation.
 - For architecture or data cases, trace the process in order: business objective → process → information need → system/technology → governance and adoption → outcome measure.
-- Keep close distinctions explicit, especially IS vs. IT, TPS/MIS/DSS/ESS, automation/rationalization/BPR/paradigm shift, architecture/infrastructure, IaaS/PaaS/SaaS, OLAP/data mining, and LAN/MAN/WAN.
+- Keep close distinctions explicit with a compact comparison table whenever two or more models or mechanisms are contrasted, especially IS vs. IT, TPS/MIS/DSS/ESS, automation/rationalization/BPR/paradigm shift, architecture/infrastructure, IaaS/PaaS/SaaS, OLAP/data mining, and LAN/MAN/WAN.
+- Pair abstract frameworks and system flows with a clean concept visualization (inline SVG in HTML outputs or a Mermaid diagram in Markdown) before diving into case steps or calculations.
 - Distinguish a slide's example from a verified real-world claim. Flag dated or uncertain examples rather than silently updating them.
 
 ## Exam simulator and answer review
 
-The static simulator lives at `../../_output/uts-simulator/`. Its question set is JSON under `sets/`. The UI and grader are course-agnostic, so a new course needs a new set file, not a code rewrite. Read [exam-set-schema.md](references/exam-set-schema.md) before editing a set.
+The static simulator lives at `../../_output/uts-simulator/`. Its question set is JSON under `sets/`. The UI and grader are course-agnostic, so a new course needs a new set file, not a code rewrite. Read [exam-set-schema.md](references/exam-set-schema.md) before editing a set. Make every question explanation self-contained from first principles: define every concept named in the stem first, include a compact comparison table when contrasting models, include a concept visualization (SVG or diagram) when structural flow matters, break down all distractors (including separating fact and cause clauses in True/False traps), and strip any third-party PII when importing LMS exam printouts after SHA-256 deduplication and visual PNG inspection.
 
 For MSI attempts, score each of 80 multiple-choice questions as 1 for the keyed option and 0 otherwise. Analyze each of five essays against its four rubric criteria. Award each criterion 0, 0.5, or 1 point based on the reasoning and evidence in the answer, allowing accurate equivalent wording. Explain missing or incorrect reasoning briefly. The essay maximum is 20, so the combined maximum is 100. Do not grade essays by keyword occurrence alone.
 
